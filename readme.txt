@@ -12,7 +12,7 @@ Requires Plugins: wpsso, woocommerce
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.3
+WC Tested Up To: 11.4.1
 Stable Tag: 6.0.0
 
 MPN, ISBN, GTIN-8, UPC, EAN, GTIN-14, net dimensions, and fluid volume for better WooCommerce Schema markup.
@@ -135,6 +135,22 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 6.1.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+	* WooCommerce v9.2.0.
+
 **Version 6.0.0 (2025/12/25)**
 
 Note that WPSSO WCMD requires WooCommerce 9.2+.
@@ -155,30 +171,13 @@ Removed the "GTIN" input field as WooCommerce 9.2+ offers a new "GTIN, UPC, EAN,
 	* WPSSO Core v21.11.2.
 	* WooCommerce v9.2.0.
 
-**Version 5.1.0 (2025/12/24)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* No longer changes the custom field option value if the input field is disabled.
-	* Updated the default "Product GTIN" custom field name from '_wpsso_product_gtin' to '_global_unique_id'.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v21.11.1.
-	* WooCommerce v6.0.0.
-
 == Upgrade Notice ==
+
+= 6.1.0-dev.1 =
+
+(TBD) None.
 
 = 6.0.0 =
 
 (2025/12/25) Removed the "GTIN" input field as WooCommerce 9.2+ offers a new "GTIN, UPC, EAN, or ISBN" input field. Moved main product dimensions and volume input fields after the WooCommerce "GTIN, UPC, EAN, or ISBN" input field.
-
-= 5.1.0 =
-
-(2025/12/24) No longer changes the custom field option value if the input field is disabled.
 
