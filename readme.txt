@@ -135,12 +135,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 6.1.0-dev.1 (TBD)**
+**Version 6.1.0-dev.1 (2026/12/19)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* None.
+	* Updated the minimum required version for WPSSO Core v22.9.0-dev.1.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -175,7 +175,7 @@ Removed the "GTIN" input field as WooCommerce 9.2+ offers a new "GTIN, UPC, EAN,
 
 = 6.1.0-dev.1 =
 
-(TBD) None.
+(2026/12/19) Updated the minimum required version for WPSSO Core v22.9.0-dev.1.
 
 = 6.0.0 =
 
